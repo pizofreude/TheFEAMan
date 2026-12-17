@@ -134,6 +134,7 @@ Collection of learning materials that can help you master the numerical techniqu
 * ANSYS: [Preloaded Bolted Joint Analysis](https://courses.ansys.com/index.php/courses/bolted-connections-2/)
 * ANSYS: [Intro to Heat Transfer in Mechanical Structures](https://courses.ansys.com/index.php/courses/heat-transfer/)
 * ANSYS: [Solid Modeling With Ansys SpaceClaim](https://courses.ansys.com/index.php/courses/solid-modeling-with-ansys-spaceclaim/)
+* AgentFEM: [Mesh refinement and reference errors: a shell roof and a standing wave](https://lab.haoming-luo.com/gallery/refinement-en.html)
 
 ## FEA Software Packages
 
